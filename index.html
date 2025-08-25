@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+  function createHeartConfetti() {
+    for (let i = 0; i < 100; i++) {
+      let heart = document.createElement('div');
+      heart.innerHTML = '💖';
+      heart.style.position = 'fixed';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.top = '-50px';
+      heart.style.fontSize = (Math.random() * 54 + 48 ) + 'px';
+      heart.style.zIndex = 1000;
+      heart.style.pointerEvents = 'none';
+      heart.style.animation = `fall ${Math.random() * 2 + 2}s linear forwards`;
+      document.body.appendChild(heart);
+
+      heart.addEventListener('animationend', () => heart.remove());
+    }
+  }
+
+  window.onload = createHeartConfetti;
+</script>
+<style>
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0.5;
+  }
+}
+</style>
+
+<meta charset="UTF-8">
+  <title>Hey kuchu puchu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Copperplate Gothic Bold', cursive, sans-serif;
+      background: linear-gradient(120deg, #fff0f6 0%, #ffd6e0 100%);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #e63946;
+      color: #fff;
+      text-align: center;
+      padding: 30px 0 20px 0;
+      border-bottom: 10px solid #ffb3c6;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+    .hearts {
+      font-size: 2em;
+      color: #ffb3c6;
+      margin-bottom: 10px;
+    }
+    main {
+      background: #fff;
+      margin: 30px auto;
+      max-width: 600px;
+      padding: 30px 40px;
+      border-radius: 16px;
+      box-shadow: 0 2px 20px #f08080;
+    }
+    h2 {
+      color: #e63946;
+      margin-top: 0;
+    }
+    p {
+      color: #d72660;
+      font-size: 1.2em;
+    }
+    form {
+      margin-top: 20px;
+    }
+    input, textarea, button {
+      font-Elephant: inherit;
+      border: 2px solid #e63946;
+      border-radius: 10px;
+      padding: 8px;
+      margin-bottom: 12px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    button {
+      background: #e63946;
+      color: #fff;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ffb3c6;
+      color: #e63946;
+    }
+    footer {
+      background: #ffb3c6;
+      color: #fff;
+      text-align: center;
+      padding: 14px 0;
+      font-size: 1em;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hearts">💕 💗 💕</div>
+    <h1>I love you!</h1>
+    <p>(MORE THAN YOU HIHI)</p>
+  </header>
+  <main>
+    <h2>Hey Love!</h2>
+    <p>I wanted you to know that you are the best thing that happened to me. And I'll be forever grateful to god for giving me my baby <3 hihi i thought why not give my precious baby a digital love letter UwU. Sooo cutu mera gulabjamun you make me feel so happpyy and so luckyy yaar thu thu thu. i eeee love what we have fr soo dreamyyy mwah mwah mwah. Think of it like our 9 month anniversary gift hihi in advance kyuki i can't keep anything from you uk he (sobs). Bhai yaar mera mann krta hai ki tekoo har trah se pyaarr kru dher saraaa uff pr ukw wo bhi kamm pdhjyega from what you really deserve my gugu. you're soooo preciouss eeeeeeeee. I pray to god whatever plans we made please make them come truee, i wanna spend my entire life with you samarth meena <3 
+I LOVE YOU ZINDAGI KE SATH BHI AUR ZINDAGI KE BAAD BHIII MWAH MWAH MWAH  </p>
+
+<button id="loveButton">Spank me for more love</button>
+<script>
+  function createKissConfetti() {
+    for (let i = 0; i < 50; i++) {
+      let kiss = document.createElement('div');
+      kiss.innerHTML = '💋';
+      kiss.style.position = 'fixed';
+      kiss.style.left = Math.random() * 100 + 'vw';
+      kiss.style.top = '-50px';
+      kiss.style.fontSize = (Math.random() * 24 + 18) + 'px';
+      kiss.style.zIndex = 1000;
+      kiss.style.pointerEvents = 'none';
+      kiss.style.animation = `fallKiss ${Math.random() * 2 + 2}s linear forwards`;
+      document.body.appendChild(kiss);
+
+      kiss.addEventListener('animationend', () => kiss.remove());
+    }
+  }
+
+  document.getElementById('loveButton').onclick = createKissConfetti;
+</script>
+
+<style>
+  @keyframes fallKiss {
+    to {
+      transform: translateY(100vh) rotate(360deg);
+      opacity: 0.5;
+    }
+  }
+
+  #loveButton {
+    background-color: #e63946;
+    color: white;
+    font-size: 1.2em;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  #loveButton:hover {
+    background-color: #ffb3c6;
+    color: #e63946;
+  }
+</style>
+
+
+    
+      </main>
+  <footer>
+    &copy; Made with ❤️ by Your Rashu
+  </footer>
+</body>
+</html>
